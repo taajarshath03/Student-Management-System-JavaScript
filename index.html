@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="detail">
+
+        <h1 id="heading">STUDENT FORM</h1>
+
+        <!-- FORM SECTION -->
+        <div id="table">
+            <form>
+                <table border="1">
+
+                    <tr>
+                        <td><b>Name</b></td>
+                        <td><input type="text" id="name" placeholder="Enter the name"></td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Age</b></td>
+                        <td><input type="number" id="age" placeholder="Enter the age"></td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Gender</b></td>
+                        <td>
+                            <input type="radio" name="Gender" value="Male"> Male
+                            <input type="radio" name="Gender" value="Female"> Female
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Course</b></td>
+                        <td>
+                            <select id="course">
+                                <option>JavaScript</option>
+                                <option>Python</option>
+                                <option>React</option>
+                                <option>HTML</option>
+                                <option>CSS</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Email</b></td>
+                        <td><input type="email" id="email" placeholder="joker123@gmail.com"></td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <button type="button" onclick="saveData()" id="size">Save</button>
+                        </td>
+                    </tr>
+
+                </table>
+            </form>
+        </div>
+
+        <!-- TABLE SECTION -->
+        <div id="tables">
+
+            <!-- Search + Sort + Dark Mode -->
+            <input type="text" id="search" placeholder="Search by Name" onkeyup="searchStudent()">
+            <button type="button" onclick="sortByAge()" id="suuuu">Sort by Age</button>
+            <button type="button" onclick="toggleDarkMode()" id="summa">Dark Mode</button>
+
+            <br><br>
+
+            <form>
+                <table border="1" id="resultTable">
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Gender</th>
+                        <th>Email</th>
+                        <th>Action</th>
+                    </tr>
+                </table>
+            </form>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
